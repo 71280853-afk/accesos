@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Clínica Sonrisa Perfecta</title>
+
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>🦷 Clinica Dental "LaloDent"</h1>
+
+    <div class="acciones">
+        <div class="carrito-icono" onclick="abrirCarrito()">
+            <i class="fas fa-calendar-check"></i>
+            <span id="contador">0</span>
+        </div>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-contenido">
+        <h2>Cuida tu sonrisa</h2>
+        <p>Atención odontológica profesional y moderna</p>
+        <button onclick="document.getElementById('nav-servicios').scrollIntoView({behavior:'smooth'})">
+            Ver servicios
+        </button>
+        <button onclick="document.getElementById('nosotros').scrollIntoView({behavior:'smooth'})">
+            Sobre nosotros
+        </button>
+    </div>
+</section>
+<section class="nav-servicios" id="nav-servicios">
+<nav class="nav-servicios">
+    <button onclick="filtrar('A')">Coronas</button>
+    <button onclick="filtrar('B')">Blanqueamiento</button>
+    <button onclick="filtrar('C')">Prótesis</button>
+    <button onclick="filtrar('D')">Curaciones</button>
+    <button onclick="filtrar('E')">Ortodoncia</button>
+    <button onclick="filtrar('F')">Limpieza</button>
+    <button onclick="filtrar('G')">Endodoncia</button>
+</nav>
+</section>
+<!-- CORONAS DE ZIRCONIO Y PORCELANA -->
+<section class="A" id="A">
+
+<div class="card A"><img src="a1.jpg"><h3>Corona de Zirconio</h3><p>Las coronas de zirconio monolítico son la opción de máxima resistencia en la odontología actual, fabricadas a partir de un solo bloque de cerámica de alta densidad mediante tecnología digital, lo que las hace prácticamente irrompibles y perfectas para molares posteriores o pacientes con bruxismo severo que necesitan una durabilidad extrema</p><p><p></p></p><p class="precio">S/ 50</p><button onclick="agregarCarrito('Limpieza Dental',50)">Reservar</button></div>
+
+<div class="card A"><img src="a2.jpg"><h3>Coronas de porcelana pura o disilicato de litio (E-Max)</h3><p>Las coronas de porcelana pura o disilicato de litio (E-Max) se posicionan como la alternativa estética por excelencia, ya que su principal virtud es la traslucidez natural que imita fielmente el esmalte de los dientes frontales, permitiendo que la luz atraviese la corona de forma idéntica a un diente real y garantizando una sonrisa invisible para los demás.</p><p></p><p class="precio">S/ 120</p><button onclick="agregarCarrito('Blanqueamiento',120)">Reservar</button></div>
+
+<div class="card A"><img src="a3.jpg"><h3>Coronas híbridas de zirconio y porcelana</h3><p>las coronas híbridas de zirconio y porcelana combinan lo mejor de ambos mundos al utilizar una base interna de zirconio para dar soporte y fuerza, recubierta exteriormente por capas de porcelana artesanal que aportan los matices, el brillo y la textura exacta de los dientes vecinos, siendo la solución ideal de alta gama para quienes no quieren sacrificar ni la resistencia estructural ni la perfección estética en cualquier zona de la boca.</p><p class="precio">S/ 80</p><button onclick="agregarCarrito('Ortodoncia',80)">Reservar</button></div>
+
+<div class="card A"><img src="a4.jpg"><h3>Consulta</h3><p>Es fundamental realizar una consulta de evaluación porque cada sonrisa es única; solo mediante un diagnóstico profesional podemos determinar el material exacto (Zirconio o Porcelana) que tu mordida necesita para evitar fracturas futuras y asegurar que el color sea 100% natural. Esta inversión inicial te garantiza un diseño a medida, evita tratamientos fallidos mucho más costosos y es el primer paso para una prótesis que te durará toda la vida.</p><p class="precio">S/ 60</p><button onclick="agregarCarrito('Extracción',60)">Reservar</button></div>
+
+
+
+<div class="card B"><img src="b1.jpg"><h3> Blanqueamiento LED o en Consultorio </h3><p>Es el método más rápido y potente, ideal para quienes buscan resultados inmediatos. Se aplica un gel de peróxido de alta concentración sobre los dientes que se activa mediante una lámpara de luz LED o láser fría. En tan solo una sesión de 45 a 60 minutos, se pueden aclarar varios tonos, siempre bajo la supervisión directa del dentista para proteger las encías y controlar la sensibilidad.</p><p class="precio">S/ 50</p><button onclick="agregarCarrito('Limpieza Dental',50)">Reservar</button></div>
+
+<div class="card B"><img src="b2.jpg"><h3>Blanqueamiento con Férulas (Tratamiento en Casa)</h3><p>Este método es más progresivo y duradero a largo plazo. El dentista toma moldes de tu boca para fabricar unas fundas de plástico transparente personalizadas (férulas), donde el paciente aplica un gel blanqueador de menor concentración durante unas horas al día o por la noche. Los resultados se ven después de una o dos semanas, permitiendo que el esmalte se aclare de forma suave y controlada.</p><p class="precio">S/ 120</p><button onclick="agregarCarrito('Blanqueamiento',120)">Reservar</button></div>
+
+<div class="card B"><img src="b3.jpg"><h3>Blanqueamiento Mixto o Combinado</h3><p>Es la opción de alta gama y la más recomendada para casos de manchas severas o para obtener la máxima blancura posible. Combina lo mejor de ambos mundos: una sesión intensa con lámpara LED en el consultorio para dar el "golpe" inicial de blancura, seguida de un refuerzo en casa con férulas personalizadas. Este método asegura que el color blanco se mantenga vibrante por mucho más tiempo y llegue a las capas más profundas del diente.</p><p class="precio">S/ 80</p><button onclick="agregarCarrito('Ortodoncia',80)">Reservar</button></div>
+
+<div class="card B"><img src="b4.jpg"><h3>Consulta</h3><p>Un blanqueamiento sin diagnóstico profesional es un riesgo para tu esmalte. Tu consulta de evaluación nos permite garantizarte una sonrisa blanca, brillante y, sobre todo, sin dolor ni daños permanentes.</p><p class="precio">S/ 60</p><button onclick="agregarCarrito('Extracción',60)">Reservar</button></div>
+
+
+
+<div class="card C"><img src="c1.jpg"><h3>Prótesis Fijas (Coronas y Puentes) </h3><p>Son la opción más cómoda y natural, ya que van cementadas sobre tus propios dientes o implantes. Al no poder retirarse, funcionan exactamente como un diente real, permitiéndote masticar con total seguridad y olvidarte de que llevas una prótesis.</p><p class="precio">S/ 50</p><button onclick="agregarCarrito('Limpieza Dental',50)">Reservar</button></div>
+
+<div class="card C"><img src="c2.jpg"><h3>Prótesis Removibles (Flexibles o Esqueléticas)</h3><p>Son soluciones prácticas y económicas para reponer varios dientes. Las flexibles son muy populares por ser estéticas y no llevar ganchos metálicos, mientras que las esqueléticas son más finas y resistentes gracias a su base de metal.</p><p class="precio">S/ 120</p><button onclick="agregarCarrito('Blanqueamiento',120)">Reservar</button></div>
+
+<div class="card C"><img src="c3.jpg"><h3>Prótesis sobre Implantes (Híbridas y Sobredentaduras)</h3><p>Es la tecnología de alta gama para quienes han perdido todos sus dientes. Pueden ser fijas (atornilladas) o con sistema de "clic" para que no se muevan al hablar o comer, devolviéndote la firmeza de una dentadura joven.</p><p class="precio">S/ 80</p><button onclick="agregarCarrito('Ortodoncia',80)">Reservar</button></div>
+
+<div class="card C"><img src="c4.jpg"><h3>Consulta</h3><p>La consulta es obligatoria porque no todas las bocas soportan el mismo tipo de prótesis. Necesitamos evaluar la salud de tus encías y la cantidad de hueso mediante radiografías para determinar si eres candidato a una prótesis fija o si una removible es lo más seguro para ti. Esta evaluación evita que inviertas en una prótesis que te cause dolor, se mueva o termine dañando los dientes sanos que te quedan, garantizando un ajuste perfecto y una estética natural desde el primer día.</p><p class="precio">S/ 60</p><button onclick="agregarCarrito('Extracción',60)">Reservar</button></div>
+
+
+<div class="card D"><img src="d1.jpg"><h3> Resinas Estéticas (Curaciones Simples)</h3><p>Es el material estrella para restaurar piezas con caries iniciales o fracturas pequeñas. Se aplica en capas de resina compuesta que se endurecen con luz LED, logrando un color idéntico al esmalte natural, lo que las hace totalmente invisibles a la vista.</p><p class="precio">S/ 50</p><button onclick="agregarCarrito('Limpieza Dental',50)">Reservar</button></div>
+
+<div class="card D"><img src="d2.jpg"><h3>Curaciones Complejas (Reconstrucciones)</h3><p>Se realizan cuando la caries ha destruido una parte importante de la corona del diente. Se utilizan resinas de alta resistencia reforzadas para soportar la fuerza de la masticación, evitando que el diente termine rompiéndose por completo.</p><p class="precio">S/ 120</p><button onclick="agregarCarrito('Blanqueamiento',120)">Reservar</button></div>
+
+<div class="card D"><img src="d3.jpg"><h3>Incrustaciones (Inlays/Onlays)</h3><p>Es una solución intermedia de alta gama para cuando el daño es demasiado grande para una resina común pero no tanto como para una corona. Se fabrican en el laboratorio a la medida exacta de la cavidad, ofreciendo una durabilidad y un ajuste superior.</p><p class="precio">S/ 80</p><button onclick="agregarCarrito('Ortodoncia',80)">Reservar</button></div>
+
+<div class="card D"><img src="d4.jpg"><h3>Consulta</h3><p>La consulta de evaluación es indispensable porque una caries profunda puede no doler hasta que llega al nervio. Solo con un examen clínico y radiográfico podemos determinar si una simple curación de resina es suficiente o si el daño ya requiere una endodoncia o una corona para salvar la pieza. Esta cita te permite tratar el problema a tiempo, ahorrándote el dolor de una emergencia y el costo de tratamientos mucho más complejos y caros.</p><p class="precio">S/ 60</p><button onclick="agregarCarrito('Extracción',60)">Reservar</button></div>
+
+
+
+<div class="card E"><img src="e1.jpg"><h3>Brackets Metálicos </h3><p>Es el sistema más utilizado por su máxima eficacia y resistencia en casos complejos. Son la opción más económica y permiten un control total del movimiento dental para resultados perfectos.</p><p class="precio">S/ 50</p><button onclick="agregarCarrito('Limpieza Dental',50)">Reservar</button></div>
+
+<div class="card E"><img src="e2.jpg"><h3>Brackets Estéticos (Cerámica y Zafiro)</h3><p>Diseñados para quienes cuidan su imagen; los de cerámica imitan el color del diente y los de zafiro son totalmente transparentes y tienen la ventaja única de que no se tiñen con el café o las comidas, manteniendo su estética todo el tratamiento.</p><p class="precio">S/ 120</p><button onclick="agregarCarrito('Blanqueamiento',120)">Reservar</button></div>
+
+<div class="card E"><img src="e3.jpg"><h3>Alineadores Invisibles</h3><p>La revolución de la ortodoncia; son fundas transparentes y removibles que puedes quitarte para comer y cepillarte. Son casi imperceptibles, ultra cómodos y evitan las molestias de los alambres.</p><p class="precio">S/ 80</p><button onclick="agregarCarrito('Ortodoncia',80)">Reservar</button></div>
+
+<div class="card E"><img src="e4.jpg"><h3>Brackets Autoligables</h3><p>Una tecnología más rápida que no utiliza las clásicas "ligas" o "cauchitos". Al eliminar la fricción, el movimiento es más suave, las citas son más rápidas y el tiempo total del tratamiento suele acortarse.</p><p class="precio">S/ 60</p><button onclick="agregarCarrito('Extracción',60)">Reservar</button></div>
+
+<div class="card E"><img src="e5.jpg"><h3>Ortodoncia Lingual</h3><p>El nivel máximo de discreción, ya que los brackets se colocan en la cara interna de los dientes. Son totalmente invisibles desde el exterior, permitiéndote corregir tu sonrisa sin que nadie sepa que llevas ortodoncia.</p><p class="precio">S/ 150</p><button onclick="agregarCarrito('Implantes',150)">Reservar</button></div>
+
+<div class="card E"><img src="e6.jpg"><h3>Consulta</h3><p>La consulta de ortodoncia es el paso más importante porque no todos los sistemas funcionan igual para todos los problemas de mordida. Necesitamos realizar un estudio radiográfico y digital para ver la salud de tus raíces y la posición de tus maxilares. Solo así podemos garantizarte qué tipo de ortodoncia (brackets o alineadores) te dará el resultado más rápido y seguro, evitando daños en el hueso y asegurando que tu inversión valga la pena con una sonrisa que dure para siempre.</p><p class="precio">S/ 40</p><button onclick="agregarCarrito('Curaciones',40)">Reservar</button></div>
+
+
+
+<div class="card F"><img src="f1.jpg"><h3>Profilaxis Simple </h3><p>Es la limpieza de rutina recomendada cada 6 meses. Se utiliza un sistema de ultrasonido para desprender el sarro sin dañar el esmalte, seguido de un pulido con pasta profiláctica que elimina manchas de café, té o cigarrillo, dejando los dientes lisos y brillantes.</p><p class="precio">S/ 50</p><button onclick="agregarCarrito('Limpieza Dental',50)">Reservar</button></div>
+
+<div class="card F"><img src="f2.jpg"><h3>Limpieza Profunda (Detartraje Supragingival)</h3><p>Se realiza cuando hay acumulaciones de sarro más antiguas y endurecidas por encima de la encía. Es fundamental para detener la inflamación y evitar que el sarro comience a destruir el hueso que sostiene tus dientes.</p><p class="precio">S/ 120</p><button onclick="agregarCarrito('Blanqueamiento',120)">Reservar</button></div>
+
+<div class="card F"><img src="f3.jpg"><h3>Tratamiento Periodontal (Raspado y Alisado)</h3><p>Es una limpieza especializada para pacientes con encías que sangran o se retraen. Se limpia cuidadosamente debajo de la encía para eliminar las bacterias que causan la enfermedad periodontal, salvando tus dientes de una posible pérdida a futuro.</p><p class="precio">S/ 80</p><button onclick="agregarCarrito('Ortodoncia',80)">Reservar</button></div>
+
+<div class="card F"><img src="f4.jpg"><h3>Consulta</h3><p>Muchos creen que una limpieza es un procedimiento estándar, pero la consulta es vital para identificar si solo necesitas una profilaxis estética o un tratamiento más profundo para tus encías. Realizar una limpieza sin evaluar el estado de tus tejidos puede ser doloroso o ineficaz si hay infecciones ocultas. Esta evaluación nos permite garantizarte un procedimiento cómodo, sin sangrados excesivos y, sobre todo, detectar caries pequeñas antes de que se conviertan en un dolor de muela costoso.</p><p class="precio">S/ 60</p><button onclick="agregarCarrito('Extracción',60)">Reservar</button></div>
+
+
+
+<div class="card G"><img src="g1.jpg"><h3> Según la Anatomía del Diente</h3><p>Endodoncia Unirradicular: Se realiza en dientes con una sola raíz y un solo conducto, como los incisivos y caninos (dientes frontales). Es el procedimiento más directo debido a la sencillez de su estructura.</p><p>Endodoncia Birradicular: Indicada para piezas con dos raíces y dos conductos, algo muy común en los premolares superiores y algunos molares inferiores.</p><p>Endodoncia Multirradicular: Es la intervención más compleja, ya que se aplica en las muelas (molares) que presentan tres o más raíces y conductos, requiriendo una limpieza profunda de toda la base masticatoria.</p><p class="precio">S/ 50</p><button onclick="agregarCarrito('Limpieza Dental',50)">Reservar</button></div>
+
+<div class="card G"><img src="g2.jpg"><h3>Según el Estado del Nervio (Pulpa)</h3><p>Biopulpectomía: Se realiza cuando el nervio aún está "vivo" pero se encuentra inflamado o dañado por un golpe o una caries profunda, causando un dolor intenso.</p><p>Necropulpectomía: Se aplica cuando el nervio ya ha muerto (necrosis) debido a una infección avanzada, a menudo acompañada de pus o quistes que deben eliminarse para sanar el hueso.</p><p>Re-tratamiento (Reendodoncia): Es un procedimiento de alta especialidad para corregir o limpiar nuevamente una endodoncia antigua que ha fallado o se ha vuelto a contaminar con bacterias.</p><p class="precio">S/ 120</p><button onclick="agregarCarrito('Blanqueamiento',120)">Reservar</button></div>
+
+<div class="card G"><img src="g3.jpg"><h3>Procedimientos Complementarios</h3><p>Apicectomía: Una pequeña cirugía necesaria cuando la infección persiste en la punta de la raíz y no se puede eliminar con una endodoncia convencional.</p><p>Restauración Post-Endodoncia: Una vez terminada la limpieza, el diente queda debilitado, por lo que evaluamos si requiere una reconstrucción con resina o una corona para devolverle su fuerza total al masticar.</p><p class="precio">S/ 80</p><button onclick="agregarCarrito('Ortodoncia',80)">Reservar</button></div>
+
+<div class="card G"><img src="g4.jpg"><h3>Consulta</h3><p>La consulta de endodoncia es obligatoria porque un dolor de muela intenso es la última señal de auxilio de tu diente. Necesitamos una radiografía de alta precisión para ver si la infección ha llegado al hueso o si el nervio aún es salvable. Esta evaluación inicial nos permite diseñar el tratamiento exacto para detener el dolor de raíz, evitar una extracción costosa y asegurarnos de que tu diente natural te acompañe por muchos años más.</p><p class="precio">S/ 60</p><button onclick="agregarCarrito('Extracción',60)">Reservar</button></div>
+
+</section>
+
+<!-- NOSOTROS -->
+<section class="nosotros" id="nosotros">
+    <button class="btn-regresar" onclick="volverInicio()">
+    ⬅ Regresar al inicio
+</button>
+    <h2>Sobre Nosotros</h2>
+
+    <p>
+        Somos una clínica especializada en salud dental,
+        brindando atención profesional, segura y de confianza.
+    </p>
+
+    <div class="info-nosotros">
+
+        <div>
+            <i class="fas fa-tooth"></i>
+            <h3>Especialistas</h3>
+            <p>Profesionales certificados</p>
+        </div>
+
+        <div>
+            <i class="fas fa-headset"></i>
+            <h3>Atención directa</h3>
+            <p>Reserva por WhatsApp</p>
+
+            <a href="https://wa.me/51951193399"
+               target="_blank"
+               class="btn-wsp-nosotros">
+               📲 Escribir
+            </a>
+        </div>
+
+        <div>
+            <i class="fas fa-star"></i>
+            <h3>Calidad</h3>
+            <p>Servicio garantizado</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- OVERLAY -->
+<div id="overlay" onclick="cerrarCarrito()"></div>
+
+<!-- PANEL -->
+<div class="carrito" id="carrito">
+
+    <div class="carrito-header">
+        <h2>Reservar Cita</h2>
+        <span class="cerrar" onclick="cerrarCarrito()">X</span>
+    </div>
+
+    <ul id="lista"></ul>
+
+    <p class="total">Total: S/ <span id="total">0</span></p>
+
+    <h3> Fecha</h3>
+    <input type="date" id="fecha">
+
+    <h3> Hora</h3>
+    <input type="time" id="hora">
+    <input type="text" id="nombre" placeholder="Nombre del paciente">
+<input type="text" id="direccion" placeholder="Dirección">
+<textarea id="observaciones" placeholder="Observaciones"></textarea>
+
+    <div class="botones-carrito">
+        <button class="btn-wsp" onclick="comprarWhatsApp()">📲 Confirmar Cita</button>
+        <button class="btn-vaciar" onclick="vaciarCarrito()">🗑 Limpiar</button>
+    </div>
+
+</div>
+
+<!-- FOOTER -->
+<footer>
+<p>Clínica Dental "LALODENT"</p>
+<p>Autor: Landeo Ñañez Yan.    Derechos Reservados</p>
+<p>Lima-Perú</p>
+<p>2026</p>
+</footer>
+
+<script src="index.js"></script>
+
+</body>
+</html>
